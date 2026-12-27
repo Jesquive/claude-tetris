@@ -64,6 +64,10 @@ jobs:
                Sé conciso. Si el issue es vago o no tiene relación con el
                proyecto, dilo en vez de inventar.
 
+            El diagnóstico se publica como comentario en el issue: escríbelo en
+            Markdown válido para GitHub (encabezados, listas, bloques de código
+            con ``` y lenguaje; sin HTML).
+
             Labels disponibles: ${{ steps.labels.outputs.json }}
 
             <issue number="${{ github.event.issue.number }}">
